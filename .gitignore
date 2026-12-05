@@ -1,0 +1,4 @@
+﻿temp-github/
+.env
+.env.*
+!.env.example
